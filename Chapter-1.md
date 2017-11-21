@@ -18,4 +18,25 @@ The turing test was proposed by Alan Turing in 1950. For a computer to pass the 
 
 Aristotle was the first to formulate a precise set of laws governing the rational part of the mind.
 
+Economics play a role in AI, Adam Smith published "An Inquiry into the Nature and Causes of the Wealth of Nations" in 1776, which marked the start of the science of economics. Economics discusses amongst other three important questions in AI:
+* How should we make decisions to maximize payoff?
+* How should we do this when others do not go along?
+* How should we do this when the payoff may be in the far future?
+
+Decision theory, which combines probability theory with utility theory, which makes a formal and complete framework for decisions made under uncertainty. 
+
+Neuroscience is the study of how the nervous system works, and particularly how the brain works and processes information.
+
+Psychology, how do humans think and act?
+
+Computer engineering, we must have powerful enough computers to be able to do all the processing required for AI to function properly.
+
+The birth of AI happened in  1956 at Dartmouth College. It was here organized a 2 month workshop with the intention to study AI. In total there were 10 attendees, including John McCarthy and Trenchard More.
+
+The early years of AI was full of success, but in a limited way. This period (1953-1969) was very optimistic. In a limited way is because when proposed that a computer can never do Y, and it did so, it was met with astoundishment.
+
+From 1966 to 1973 a dose of reality kicked in, when the programs was applied to more diverse and real world problems and failed.
+
+Knowledge based systems, the key to power? (1969-1979)
+
 
