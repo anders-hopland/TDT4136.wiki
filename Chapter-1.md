@@ -31,6 +31,7 @@ Psychology, how do humans think and act?
 
 Computer engineering, we must have powerful enough computers to be able to do all the processing required for AI to function properly.
 
+## The birth of AI
 The birth of AI happened in  1956 at Dartmouth College. It was here organized a 2 month workshop with the intention to study AI. In total there were 10 attendees, including John McCarthy and Trenchard More.
 
 The early years of AI was full of success, but in a limited way. This period (1953-1969) was very optimistic. In a limited way is because when proposed that a computer can never do Y, and it did so, it was met with astoundishment.
