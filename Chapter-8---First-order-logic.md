@@ -16,4 +16,22 @@
   * Funksjonssymboler som står for funksjoner
 * Hver modell i første ordens logikk må ha nok informasjon til å bestemme om en setning er sann eller usann.
 * Det er mulig å ha motstridende informasjon i to modeler, det er opp til KB å utelukke disse. 
-* Kort oppsummert så er en modell i første ordens logikk et sett med objekter og interpretasjoner som konstante symboler til objekter, predikate symboler til relasjoner på de objektene og funksjonssymboler til funksjoner på de objektene.
+* **Kort oppsummert så er en modell i første ordens logikk et sett med objekter og interpretasjoner som konstante symboler til objekter, predikate symboler til relasjoner på de objektene og funksjonssymboler til funksjoner på de objektene.**
+
+## Komplekse setninger
+* Vi kan bruke logiske konnektiver til å bygge komplekse setninger.
+* Disse logiske konnentivene har samme syntaks og semantikk som i predikatlogikk
+* Konnektivene inkluderer blant annet
+  * Negasjon
+  * Og
+  * Eller
+  * Implikasjon
+
+## Quantifiers
+* Første ordens logikk består av to quantifiers (Kvantifikatorer)
+  * Universell som betyr for alle ... Denne blir representert som en opp ned A.
+  * Eksistensiell som betyr det finnes. Denne blir representert som en bak frem E.
+
+
+
+
