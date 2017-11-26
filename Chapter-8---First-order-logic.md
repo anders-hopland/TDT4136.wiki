@@ -31,6 +31,9 @@
 * Første ordens logikk består av to quantifiers (Kvantifikatorer)
   * Universell som betyr for alle ... Denne blir representert som en opp ned A.
   * Eksistensiell som betyr det finnes. Denne blir representert som en bak frem E.
+* Kvantifikatorene kan bi nøstet
+* Kvantifikatorene kan gjøres om ved hjelp av De Morgan, noe som fører til at vi i teorien bare hadde trengt en kvantifikator, men det er lettere å forholde seg til 2
+* Første ordens logikk inneholder en ekstra måte å lage atomiske setninger, i tillegg til predikater. Vi kan bruke likhetstegnet (=) til å vise at to termer referer til det samme objektet.
 
 
 
